@@ -5,11 +5,11 @@
 # 🎰 daily-slop-games
 
 <a href="https://github.com/teobot/daily-slop-games">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=F75C7E&center=true&vCenter=true&width=520&lines=one+tab.+thirty-one+daily+games.;guess+the+thing.+share+the+grid.;procrastination%2C+curated." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=F75C7E&center=true&vCenter=true&width=520&lines=one+tab.+thirty-three+daily+games.;guess+the+thing.+share+the+grid.;procrastination%2C+curated." alt="Typing SVG" />
 </a>
 
 <p>
-  <img src="https://img.shields.io/badge/games-31-ff69b4?style=for-the-badge&logo=gamejolt&logoColor=white" alt="games" />
+  <img src="https://img.shields.io/badge/games-33-ff69b4?style=for-the-badge&logo=gamejolt&logoColor=white" alt="games" />
   <img src="https://img.shields.io/badge/productivity-0%25-red?style=for-the-badge" alt="productivity" />
   <img src="https://img.shields.io/github/stars/teobot/daily-slop-games?style=for-the-badge&color=yellow" alt="stars" />
   <img src="https://img.shields.io/github/last-commit/teobot/daily-slop-games?style=for-the-badge&color=blueviolet" alt="last commit" />
@@ -58,6 +58,8 @@
 | <img src="https://www.google.com/s2/favicons?domain=mcdle.net&sz=32" width="20" /> | **MCdle** | [mcdle.net](https://www.mcdle.net/en_gb) |
 | <img src="https://www.google.com/s2/favicons?domain=autoguessr.com&sz=32" width="20" /> | **AutoGuessr** | [autoguessr.com](https://autoguessr.com/) |
 | <img src="https://www.google.com/s2/favicons?domain=angle.wtf&sz=32" width="20" /> | **Angle** | [angle.wtf](https://angle.wtf/) |
+| <img src="https://www.google.com/s2/favicons?domain=antgames.ai&sz=32" width="20" /> | **Bridge Stress Test** | [antgames.ai/play/bridge-stress-test](https://antgames.ai/play/bridge-stress-test/) |
+| <img src="https://www.google.com/s2/favicons?domain=antgames.ai&sz=32" width="20" /> | **Star Against the Dark** | [antgames.ai/play/star-against-the-dark](https://antgames.ai/play/star-against-the-dark/) |
 
 <p align="right"><a href="#top">⬆️ back to top</a></p>
 
@@ -66,7 +68,7 @@
 <sub>Not daily, but absolutely worth your time — games, puzzles and oddities.</sub>
 
 <details open>
-<summary><b>Show the good stuff (7)</b></summary>
+<summary><b>Show the good stuff (9)</b></summary>
 <br />
 
 | | Game | Link |
@@ -78,6 +80,8 @@
 | <img src="https://www.google.com/s2/favicons?domain=puzzlemadness.co.uk&sz=32" width="20" /> | **Train Tracks** | [puzzlemadness.co.uk](https://puzzlemadness.co.uk/traintracks/medium) |
 | <img src="https://www.google.com/s2/favicons?domain=nerdlegame.com&sz=32" width="20" /> | **Nerdle** | [nerdlegame.com](https://nerdlegame.com/) |
 | <img src="https://www.google.com/s2/favicons?domain=spotle.io&sz=32" width="20" /> | **Spotle** | [spotle.io](https://spotle.io/) |
+| <img src="https://www.google.com/s2/favicons?domain=antgames.ai&sz=32" width="20" /> | **Warship Workshop** | [antgames.ai/play/warship-workshop](https://antgames.ai/play/warship-workshop/#play) |
+| <img src="https://www.google.com/s2/favicons?domain=antgames.ai&sz=32" width="20" /> | **Scarecrow Smasher** | [antgames.ai/play/scarecrow-smasher](https://antgames.ai/play/scarecrow-smasher/) |
 
 </details>
 
