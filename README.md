@@ -58,6 +58,7 @@
 | <img src="https://www.google.com/s2/favicons?domain=mcdle.net&sz=32" width="20" /> | **MCdle** | [mcdle.net](https://www.mcdle.net/en_gb) |
 | <img src="https://www.google.com/s2/favicons?domain=autoguessr.com&sz=32" width="20" /> | **AutoGuessr** | [autoguessr.com](https://autoguessr.com/) |
 | <img src="https://www.google.com/s2/favicons?domain=angle.wtf&sz=32" width="20" /> | **Angle** | [angle.wtf](https://angle.wtf/) |
+| <img src="https://www.google.com/s2/favicons?domain=trionine.day&sz=32" width="20" /> | **TrioNine** | [trionine.day](https://trionine.day/) |
 
 <p align="right"><a href="#top">⬆️ back to top</a></p>
 
