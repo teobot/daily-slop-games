@@ -35,6 +35,7 @@
 | | Game | Link |
 |:-:|:--|:--|
 | <img src="https://www.google.com/s2/favicons?domain=krillion.io&sz=32" width="20" /> | **Krillion** | [krillion.io](https://krillion.io/) |
+| <img src="https://www.google.com/s2/favicons?domain=gameslikekrillion.me&sz=32" width="20" /> | **Games Like Krillion** | [gameslikekrillion.me](https://gameslikekrillion.me/) |
 | <img src="https://www.google.com/s2/favicons?domain=enclose.horse&sz=32" width="20" /> | **Enclose Horse** | [enclose.horse](https://enclose.horse/) |
 | <img src="https://www.google.com/s2/favicons?domain=linkedin.com&sz=32" width="20" /> | **LinkedIn Games** | [linkedin.com/games](https://www.linkedin.com/games/) |
 | <img src="https://www.google.com/s2/favicons?domain=fermi.gg&sz=32" width="20" /> | **Fermi** | [fermi.gg](https://fermi.gg/) |
